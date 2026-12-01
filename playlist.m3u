@@ -1,86 +1,86 @@
 #EXTM3U
 
 #EXTINF:-1, РОССИЯ 1
-https://server.musical.uz/tv/russia1/index.m3u8?token=40b2036d2537a1d1473d94cdbf37d339c75ad0f6-b03110fc6de08749d31288a2293fe961-1796065881-1796055081&remote=3.41.210.138|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/tv/russia1/index.m3u8?token=97a4f613bdb5db6880c24203f3b56e2634b59aae-6e30c7603fd5a9b8f503e46b0500cb85-1796177409-1796166609&remote=64.236.134.213|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, НТВ
-https://server.musical.uz/ntvhd_web/index.m3u8?token=9f9e380f6522f62217612836c4c1f8fbaf8decdb-0940019d8348723b3ef6f8ac04814c71-1796065895-1796055095&remote=3.41.210.138|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/ntvhd_web/index.m3u8?token=44e5039643cb83422388af12818454fdc89e30d4-f1235fd2c9beef5e271c7747bfa707c6-1796177423-1796166623&remote=64.236.134.213|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, РЕН ТВ
-https://server.musical.uz/rentv/index.m3u8?token=983c15348d1f3000042c533eff39e1cf476f966a-97ce784550e9390a55aee938c5ef550b-1796065909-1796055109&remote=3.41.210.138|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/rentv/index.m3u8?token=d7d7e99b690e814b36578fff4673045db6a6dd1c-07f237cf7a140d640489e410db4aabbe-1796177437-1796166637&remote=64.236.134.213|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ПЕРВЫЙ КАНАЛ
-https://server.musical.uz/1tv/index.m3u8?token=6718c63f9465f7adbfdcb252908f1c9ac1567f22-5b03e2c42bee2c2a1ca38c016f76c1ad-1796065922-1796055122&remote=3.41.210.138|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/1tv/index.m3u8?token=c82390eed961364f2c020e8f34f325515c8832b7-73099799a8e70b53670e1618af08825b-1796177451-1796166651&remote=64.236.134.213|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, РОССИЯ 24
-https://server.musical.uz/russia24/index.m3u8?token=874d72698d6ebd7d0e10a12aa004f6acb69a7b9e-bc9379a9e22bd7f28a49323ffb4f0a3e-1796065936-1796055136&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/russia24/index.m3u8?token=2da9ce86f48cd9b98434b53d83f82ef37c905edb-ad7b5985944887ae0ad6fe81a878d09c-1796177465-1796166665&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, РТР ПЛАНЕТА
 https://player.smotrim.ru/iframe/stream/live_id/d7fef212-df66-485d-9952-7eab82d7d51b.m3u8|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, КАНАЛ Ю
-https://server.musical.uz/utv_web/index.m3u8?token=a48626f29e758e30d22fc59280a6a4cafe158135-5a07ed23f860976ee27208b81323398c-1796065964-1796055164&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/utv_web/index.m3u8?token=6b544f44895fe4541c4573d4ddfd0c2fcd894435-1f53155a4f48009500edaf017213a8ff-1796177493-1796166693&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ТОП 100
-https://server.musical.uz/tv/russia1/index.m3u8?token=599410d963fb17a0bf9fce7e0724ea7562ec062c-065fcf0c3f83d0c417a858aff4d1e819-1796065990-1796055190&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/tv/russia1/index.m3u8?token=16745ba926a5bb2c024bc8669c19cdae8ea7e4fa-17004d210a6889276c8241fd49042f76-1796177519-1796166719&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, МАТЧ ТВ
-https://edge02d.mediavitrina.ru/hls-livef6/matchtv/tracks-v3a1/mono.m3u8?token=v2.qDHkIhqf44mwong-WmtIChQJojzlu_mu_qGgPe0XszY.XjtUzUXsK0cLdhNLSijpWdpiSlUdvsPWIZDBnbnllSE.1796660316.e7316d00998062e5b246f3dbf3a1a657|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://edge01r.mediavitrina.ru/hls-livef6/matchtv/tracks-v3a1/mono.m3u8?token=v2.xyj4Gp2DlAMgh-TxsvMPsFq8VhO-H_ioZ5ccMph6nCo.Dtfv_o_MubCmuCNbsrmHbweAnfU9zORWSlPfhjRiRxc.1796771845.6bb51555ebf774702565126d4a9d5db2|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, МОСФИЛЬМ ЗОЛОТАЯ КОЛЛЕКЦИЯ
-https://server.musical.uz/mos-film_web/index.m3u8?token=68b3e4708ac510369b2fb5f50fb57f5dca246ae6-59f0601f0ecc7e32e58cce7d87a0730a-1796066068-1796055268&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/mos-film_web/index.m3u8?token=bf6d8673b780993318f196a9dd9c99dd0adbfe3a-31c5ee463185fc226f622bd26e6ad7b1-1796177598-1796166798&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ТНТ
-https://server.musical.uz/tnt/index.m3u8?token=a93a27fc13cdd5f2fe56a11fc93c29200e8f0434-7f9ba1447f3fbb548885dd854e3bf975-1796066082-1796055282&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/tnt/index.m3u8?token=87fb5dde3ee9b3b078d12f065842bb7739df67b2-141c603e3abfda8fce3b7f444112f4c0-1796177611-1796166811&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ПЯТЫЙ КАНАЛ
-https://server.musical.uz/5-ch_web/index.m3u8?token=a17440cd21e1672d3d513d17dc412286926ede06-00a1c34f8d5c736d100d9bd3af4b96fc-1796066095-1796055295&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/5-ch_web/index.m3u8?token=46db6abb37b7912888c38f0b143bb6014c05c11d-955dd4be9b9477edab128bac55d33304-1796177625-1796166825&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ТВ ЦЕНТР
-https://server.musical.uz/tvcentr/index.m3u8?token=0e36a5518f7290b2c8fdb5685445270008b44c2f-a4de474ac8fcd5ef2ad8aac7c0559fe7-1796066109-1796055309&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/tvcentr/index.m3u8?token=f14474a01b9ad5a4c43fb792a46a9d4e402793c1-511db65cba9b66fec96b4ad3cf0439aa-1796177639-1796166839&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, EURONEWS
-https://server.musical.uz/euronews/index.m3u8?token=3f17e6ba51f290c576c6f630bac23fdbea9d7004-b291f7899548d440373f713271fdbdc3-1796066123-1796055323&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/euronews/index.m3u8?token=b3d2363616df342a4598336fe34072c64fa82666-90b926ba43242ad5f0c2d9c41be4c3c6-1796177652-1796166852&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ЗВЕЗДА
-https://server.musical.uz/zvezda/index.m3u8?token=b5a7cadf19adbb50a84e368ccb5eb05c256a58bf-f22bc210add008d7772fb243d5e6d22b-1796066136-1796055336&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/zvezda/index.m3u8?token=a70eb525b7dd9817bc5395b20a23e0a362e875d8-d64f43a76da8cdfe7d4fa1b1b8092c3c-1796177666-1796166866&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, НТВ ХИТ
-https://server.musical.uz/ntvxit_web/index.m3u8?token=7fd9304b2489dad6536886280d21c307728f84dd-5d5d2dccca4dab3b7ae52d426cb0bde3-1796066150-1796055350&remote=3.41.210.138|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/ntvxit_web/index.m3u8?token=aa7a77efc3c9f6a8d058438b6fc97a6911c86bf1-cf9a5968fa76799effe92e965afbaffe-1796177680-1796166880&remote=64.236.134.213|Referer=https://player.mediavitrina.ruMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, КИНО ТВ
-https://server.musical.uz/kinotv_web/index.m3u8?token=0281fab2858d7c88e7e82806fc26727094ce0d88-2116cc48fe2f58df5c2ab9fd32ec7194-1796066164-1796055364&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/kinotv_web/index.m3u8?token=5e852c26aba5408c6770094d5660399572ae7134-087b2e1a8ac3ea1c7f52e76cb438ae22-1796177694-1796166894&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ДОМАШНИЙ
-https://server.musical.uz/dom_web/index.m3u8?token=d11dc9c3a45829607992ef61391bf7bde5bf7c4f-cfb7f34c2663357c7fcf48aaecd00adc-1796066178-1796055378&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/tv/dom_web/index.m3u8?token=2245bb81855217bd52cec1a5f0a0810a3110e9af-35a40635349dabd1c850e1cb74c92b55-1796177707-1796166907&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, COMEDY CENTRAL
-https://server.musical.uz/tv/paramount_web/index.m3u8?token=afe9a71346935893e1f366890c6d9cc9cf5a6073-81ca18c23ff0066b49c6d50fd9b0373a-1796066191-1796055391&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/tv/paramount_web/index.m3u8?token=01f4ffcdbaab59177e855eef784f88efc5362511-9334965a13ac8a7304ce683472a3fab9-1796177722-1796166922&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ДОМ КИНО
-https://server.musical.uz/domkino_web/index.m3u8?token=377f1e244c5c3967e8c4997d21c15f9cc112a5f7-35b9153e0a7a5368a77b85c45a6970a3-1796066205-1796055405&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/domkino_web/index.m3u8?token=4e9e1be92ab9108ac2c1548228ffefe9cfa498a0-4ef09809c189d0ac9d42ad59938ff7d6-1796177735-1796166935&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, СТС
-https://server.musical.uz/ctc_web/index.m3u8?token=e025ccc4f2ce4063bd4cc067b55a7298ba8453a9-589becd7495ae0633ffcdc54164d3b65-1796066218-1796055418&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/ctc_web/index.m3u8?token=b5187652ed1f7b1ea69789dd0270f8790c8ac96a-40c3b5be446ae6e7c3a8a923898bd1c6-1796177749-1796166949&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, СОЛОВЬЕВ LIVE
-https://server.musical.uz/solovev-live/index.m3u8?token=413c6f8b56d93926e35f6a98356c67b290c03581-2a63de3c068985830a7819641e4b3ac8-1796066232-1796055432&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/solovev-live/index.m3u8?token=c98d84f2463f1da52071ecab539fb2daa99808f0-790649a29fe71121036ec8bd904ab614-1796177763-1796166963&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ПЯТНИЦА
-https://server.musical.uz/friday/index.m3u8?token=a5a23dd0cd79d781a7aff04049c2a201d89041ed-3540d4ee4dd9cfb4a26226fcb016d250-1796066246-1796055446&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/friday/index.m3u8?token=77369066c0d20b5d73437c1310b6318dbd06c314-8e743fa5e86d14ac1c8c26d7a3611ae2-1796177777-1796166977&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, МИР
-https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/int/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=66b2d1fd60123162dc1839635f0d1180|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/tracks-v1a1/mono.m3u8|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, МОСКВА ДОВЕРИЕ
-https://server.musical.uz/moskva-doveria/index.m3u8?token=9dd84e0e5671bbe7a973c28b45d6f4731753d935-505953329d226123ca1e8bab2df1b0a0-1796066349-1796055549&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/moskva-doveria/index.m3u8?token=865a5bf0972bbd1105412021e8159feb21931875-a217cfaf2ef79225b1231b41b13b990b-1796177880-1796167080&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ТВ3
-https://server.musical.uz/tv3/index.m3u8?token=24e4ef7b715dace1843e10b9d2b9cf52d7c5d4f7-16ae9baeb40a9a7e52c8dc2c76ccdb57-1796066363-1796055563&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/tv3/index.m3u8?token=a28094c452c6b7d8889ef88ae0443df75b2836b7-bdf4fb0f324e73a2bc1da67577375904-1796177893-1796167093&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, КАРУСЕЛЬ
-https://server1.musical.uz/karusel_web/index.m3u8?token=48b5be66a4d3bf20a522ba963aca3a563bbdf644-e2c39b718cbca6c41e0134ef6705a55a-1796066376-1796055576&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server1.musical.uz/karusel_web/index.m3u8?token=dce8a081e62530167d7023cb4fd96d5a6a46abe0-ad06516093ac1ee2c11114d567534fe1-1796177907-1796167107&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
 #EXTINF:-1, ОБЩЕСТВЕННЫЕ
-https://server.musical.uz/tv/russia1/index.m3u8?token=30818aabf775cb32d21bb65b086239d9c56de5f7-ac05533b60322455842454f40530b2c7-1796067009-1796056209&remote=3.41.210.138|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://server.musical.uz/tv/russia1/index.m3u8?token=9f2d00931b816bf8479dd05f0fe585b39fd43022-5ef15638b169e544d320f507153a26a2-1796178541-1796167741&remote=64.236.134.213|Referer=https://smotrettv.comMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 
